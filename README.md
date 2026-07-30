@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm David 👋
 
-<!--
-**DavidBatelman/DavidBatelman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI Software Engineer | Computer Science @ Toronto Metropolitan University
 
-Here are some ideas to get you started:
+I'm passionate about building intelligent software that solves real-world problems through machine learning, backend engineering, and modern AI systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Technologies
+
+- Python
+- FastAPI
+- Machine Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- React
+- SQL
+- Redis
+
+### 🚀 Featured Projects
+
+#### 🚑 Crisis Triage
+An AI-powered disaster response platform that classifies emergency reports, clusters incidents, and streams real-time updates to dispatchers.
+
+#### 🤖 AI Knowledge Assistant
+A conversational RAG platform supporting semantic search, document ingestion, and context-aware question answering.
+
+#### 🧬 RocketEvolve
+A genetic algorithm simulator that evolves increasingly efficient rocket flight paths using evolutionary computing.
+
+### 🌐 Portfolio
+
+➡️ https://davidbatelman.vercel.app
+
+### 💼 LinkedIn
+
+➡️ https://linkedin.com/in/david-batelman
+
+---
+
+Always learning. Always building.
