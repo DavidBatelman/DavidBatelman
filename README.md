@@ -1,6 +1,6 @@
 # Hi, I'm David 👋
 
-## AI Software Engineer | Computer Science @ Toronto Metropolitan University
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=AI+Software+Engineer;Computer+Science+Student+%40+TMU;Building+AI+Systems;Machine+Learning+%7C+LLMs+%7C+FastAPI)](https://git.io/typing-svg)
 
 I'm passionate about building intelligent software that solves real-world problems through machine learning, backend engineering, and modern AI systems.
 
